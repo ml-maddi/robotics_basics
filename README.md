@@ -1,0 +1,15 @@
+# Robotics Basics
+
+A hands-on collection of my electronics, IoT, and robotics projects built and simulated on [Velxio](https://velxio.dev/) using ESP32 and Arduino.
+
+## Projects
+
+| # | Project | Components | Demo & Code |
+| :-: | :--- | :--- | :--- |
+| 01 | **ESP32 Servo Motor Sweep** | ESP32 DevKit V1, 180° Servo Motor | [View Project](./01_esp32_servo_sweep/) |
+| 02 | *(Coming Soon)* | — | — |
+
+## How to Run Any Project
+1. Open any project folder above to see its wiring diagram, animated demo, and full explanation.
+2. Copy the `.ino` code into [Velxio Editor](https://velxio.dev/editor/) (or Arduino IDE) and install any listed libraries.
+3. Wire the components as shown in the project's `README.md` and click **Run**.
