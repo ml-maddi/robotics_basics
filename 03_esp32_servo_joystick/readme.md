@@ -7,6 +7,7 @@ A simulated robotics and embedded systems project built on **[Velxio](https://ve
 ## Live Demo
 
 ![ESP32 Servo Joystick Demo](assets/working.gif)
+
 [Live Simulation](https://velxio.dev/ml-maddi-99/esp32servojoystick1/)
 
 ---
