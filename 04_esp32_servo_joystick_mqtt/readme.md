@@ -13,7 +13,7 @@ Moving either controller automatically hands over control without the two inputs
 
 ![ESP32 Servo Joystick MQTT Demo](assets/working.gif)
 
-![Live Simulation](https://velxio.dev/ml-maddi-99/esp32servojoystick/)
+[Live Simulation](https://velxio.dev/ml-maddi-99/esp32servojoystick/)
 
 ---
 
