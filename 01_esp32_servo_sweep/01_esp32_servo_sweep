@@ -1,0 +1,20 @@
+// Arduino Blink Example
+#include <ESP32Servo.h>
+#define servo_pin 26
+
+Servo myServo;
+void setup() {
+  // pinMode(LED_BUILTIN, OUTPUT);
+  myServo.attach(servo_pin);
+}
+
+void loop() {
+  for (int i = 0; i < 180; i++) {
+    myServo.write(i);
+    delay(15);
+  }
+  for (int i = 180; i >= 0; i--) {
+    myServo.write(i);
+    delay(15);
+  }
+}
